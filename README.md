@@ -37,4 +37,4 @@ All scripts skip results that already exist, so an interrupted run can be contin
 
 ## Note
 
-The Kodak photos are not included; they can be downloaded from the link above. 
+The Kodak photos are not included; they can be downloaded from the link above.AI assistance (Claude, Anthropic) was used in this project, as listed in the Record of AI Tools Used in the paper.
