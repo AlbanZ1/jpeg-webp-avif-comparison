@@ -1,0 +1,4 @@
+format,run1_median_ms,run2_median_ms,diff_pct,x_jpeg_run1,x_jpeg_run2,corr_run1_run2
+JPEG,1.95,1.47,-24.8,1.0,1.0,0.24
+WEBP,58.6,47.27,-19.3,30.0,32.2,0.45
+AVIF,190.58,178.21,-6.5,97.6,121.3,0.95

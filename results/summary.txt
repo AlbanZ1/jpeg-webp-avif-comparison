@@ -1,0 +1,19 @@
+Rows: 1296  photos: 24  formats: ['AVIF', 'JPEG', 'WEBP']
+
+RQ1 - file-size saving vs JPEG at the same quality (median over photos, % smaller):
+ metric  target format  n  median  mean  q25  q75
+psnr_db   32.00   AVIF 24    50.7  51.3 43.7 59.7
+psnr_db   32.00   WEBP 24    38.2  40.0 33.2 46.4
+psnr_db   36.00   AVIF 24    44.0  45.0 39.8 51.1
+psnr_db   36.00   WEBP 24    34.4  35.7 31.6 40.1
+   ssim    0.90   AVIF 24    44.7  47.0 41.3 52.4
+   ssim    0.90   WEBP 24    29.1  32.2 27.5 36.0
+   ssim    0.95   AVIF 24    41.2  42.1 38.8 42.9
+   ssim    0.95   WEBP 24    30.6  31.1 29.1 32.5
+
+RQ2 - encoding time per photo (ms, over all photos and quality settings):
+        median     q25     q75    mean  x_slower_than_jpeg
+format                                                    
+JPEG      1.95    1.45    2.87    2.23                 1.0
+WEBP     58.60   46.06   69.70   59.78                30.1
+AVIF    190.58  142.39  265.18  213.04                97.7
